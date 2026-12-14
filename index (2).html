@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e8e1f8">
+<title>Happy Birthday, Dr. Anuska 🩺</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23b79ee6' d='M12 21s-8-5.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.6-8 11-8 11z'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Montserrat:wght@400;500&family=Noto+Serif+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* ===== Palette & tokens (lavender · ivory · powder-blue · champagne-gold) ===== */
+:root{--ink:#3a2e5a;--ink2:#6b5f8e;--lav:#e8e1f8;--lil:#d6c9f2;--iv:#fdf8ee;--blue:#cfe2f4;--gold:#c9a45c;--gold2:#ecdcae;--serif:'Cormorant Garamond',Georgia,serif;--script:'Great Vibes','Brush Script MT',cursive;--sans:'Montserrat',system-ui,sans-serif;--bn:'Noto Serif Bengali','Hind Siliguri',serif;--ease:cubic-bezier(.2,.8,.2,1);--cur:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23b79ee6' stroke='%23fff' d='M12 21s-8-5.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.6-8 11-8 11z'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);min-height:100vh;overflow-x:hidden;background:linear-gradient(160deg,#efe9fb,#fdf8ee 38%,#e3eef9 68%,#e6dcf6);background-size:220% 220%;animation:bg 28s ease infinite}
+body{overflow:hidden}body:not(.in) .dots,body:not(.in) .back{display:none}
+@media(pointer:fine){body,a,button{cursor:var(--cur) 12 12,auto}}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.orb{position:fixed;border-radius:50%;filter:blur(80px);opacity:.55;pointer-events:none;z-index:0}
+.o1{width:48vmax;height:48vmax;background:#cdbdf0;left:-14vmax;top:-10vmax}.o2{width:40vmax;height:40vmax;background:#b9d6f2;right:-12vmax;top:40vh}.o3{width:32vmax;height:32vmax;background:#f1e0b5;left:25vw;bottom:-18vmax;opacity:.45}
+#fx{position:fixed;inset:0;z-index:1;pointer-events:none}
+#prog{position:fixed;left:0;top:0;height:3px;width:100%;z-index:80;background:linear-gradient(90deg,var(--lil),var(--gold));transform:scaleX(0);transform-origin:0;transition:transform 1.4s var(--ease)}
+svg{overflow:visible}
+/* ===== Intro ===== */
+#intro{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;padding:24px;text-align:center;transition:opacity 1.1s var(--ease) .15s,transform 1.4s var(--ease),filter 1.1s}
+#intro.leave{opacity:0;transform:scale(1.25);filter:blur(16px);pointer-events:none}
+#bloom{position:fixed;left:50%;top:60%;width:40vmax;height:40vmax;margin:-20vmax;border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(236,220,174,.9) 30%,rgba(214,201,242,.0) 70%);transform:scale(0);opacity:0;z-index:55;pointer-events:none}
+#bloom.go{animation:bloom 1.6s var(--ease) forwards}
+.idec{position:absolute;width:clamp(70px,14vw,150px);opacity:.8;animation:float 7s ease-in-out infinite}
+.il{font:italic 500 clamp(1.2rem,3.4vw,1.8rem)/1.4 var(--serif);color:var(--ink2);letter-spacing:.04em}
+.il2{font:600 clamp(2rem,6vw,3.5rem)/1.2 var(--serif);max-width:15em}
+#open{opacity:0;animation:pulse 2.6s ease-in-out infinite,fadein 1.2s 4.6s forwards}
+.btn{display:inline-block;font:500 .8rem var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--ink);background:linear-gradient(135deg,#fff8e6,var(--gold2),#d9bb7a);border:0;border-radius:99px;padding:1.05rem 2.2rem;position:relative;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.btn::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.7),transparent 70%);transform:translateX(-120%);transition:transform .8s}
+.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 12px 40px rgba(201,164,92,.55)}.btn:hover::after{transform:translateX(120%)}.btn:active{transform:scale(.97)}
+/* ===== Layout, reveals & word animation ===== */
+.sec{position:relative;z-index:2;min-height:100vh;padding:100px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5rem;text-align:center}
+.rv{opacity:0;transform:translateY(44px) scale(.98);filter:blur(8px);transition:opacity 1.3s var(--ease),transform 1.3s var(--ease),filter 1.3s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none;filter:none}
+.w{display:inline-block;opacity:0;transform:translateY(.6em);filter:blur(6px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s;transition-delay:calc(var(--i)*85ms + var(--d,0s))}
+[data-split].in .w{opacity:1;transform:none;filter:none}
+h2{font:italic 500 clamp(2rem,6vw,3.5rem)/1.15 var(--serif);max-width:16em}
+h2 .steth{width:.9em;vertical-align:-.08em}
+.eyebrow{font:500 .85rem var(--sans);letter-spacing:.45em;color:var(--gold)}
+.lead{font:italic 500 clamp(1.2rem,3vw,1.7rem)/1.55 var(--serif);max-width:28em;color:var(--ink2)}
+.glass{background:rgba(255,255,255,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.8);border-radius:26px;box-shadow:0 24px 60px rgba(120,100,180,.18)}
+.dec{position:absolute;pointer-events:none;width:clamp(60px,12vw,130px);opacity:.75;z-index:0}
+.dots{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:14px}
+.dots a{width:10px;height:10px;border-radius:50%;border:1px solid var(--gold);position:relative;transition:.3s}.dots a::after{content:'';position:absolute;inset:-8px}.dots a:hover{background:var(--gold);transform:scale(1.4)}
+/* ===== Hero ===== */
+.hb{display:block;font:600 clamp(1.8rem,6vw,3.6rem) var(--serif);letter-spacing:.05em}
+.nm{display:flex;align-items:center;justify-content:center;gap:.1em;flex-wrap:wrap;font:clamp(4rem,17vw,9.5rem)/1.1 var(--script);color:#6a54ab;text-shadow:0 6px 40px rgba(183,158,230,.6)}
+.steth{width:.62em;height:.62em;color:#6a54ab;transform-origin:30% 8%;animation:sway 4.5s ease-in-out infinite}
+.hrt{font-size:.5em;color:var(--gold);animation:beat 2s infinite}
+.pill{display:inline-flex;flex-direction:column;gap:.35rem;padding:.9rem 2rem;align-items:center}
+.pill b{font:500 1.1rem var(--sans);letter-spacing:.4em;color:var(--gold)}.pill small{font:italic 500 1.1rem var(--serif);color:var(--ink2)}
+.cake{position:relative;width:min(240px,62vw)}.cake.big{width:min(340px,82vw)}
+.cake svg{width:100%;display:block;filter:drop-shadow(0 18px 30px rgba(140,110,200,.3))}
+.candle{position:absolute;top:14%;height:33%;width:9px;transform:translateX(-50%);border:0;padding:0;border-radius:3px 3px 0 0;background:linear-gradient(#fff,var(--blue))}
+button.candle::after{content:'';position:absolute;inset:-34px -16px 0}
+.candle::before{content:'';position:absolute;left:50%;top:-22px;width:12px;height:22px;margin-left:-6px;border-radius:50%/62% 62% 38% 38%;background:radial-gradient(#fff,#ffd980 55%,#f4a94e);box-shadow:0 0 22px 8px rgba(255,205,110,.55);transform-origin:bottom;animation:flick .35s infinite alternate;transition:opacity .5s,transform .5s}
+.candle.out::before{opacity:0;transform:scale(.2) translateY(-14px);animation:none}
+.garden{display:flex;gap:1.2rem;justify-content:center}.gf{width:64px;height:64px;border:0;background:none;padding:0;animation:float 5s ease-in-out infinite}.gf:nth-child(2){animation-delay:-1.6s}.gf:nth-child(3){animation-delay:-3.2s}
+.gf svg{width:100%;height:100%;transition:transform .5s var(--ease)}.gf:hover svg{transform:scale(1.18) rotate(18deg)}.gf.pop svg{animation:pop .9s var(--ease)}
+.hint{font:400 .95rem/1.7 var(--sans);color:var(--ink2);max-width:32em}
+.swapbox{font:italic 500 clamp(1.25rem,3.4vw,1.8rem)/1.45 var(--serif);min-height:2.6em;max-width:22em;color:var(--ink)}.swap{animation:swap .9s var(--ease)}
+/* ===== Bengali letter ===== */
+.paper{position:relative;max-width:660px;width:100%;padding:clamp(2rem,6vw,4rem) clamp(1.4rem,6vw,3.5rem);background:linear-gradient(#fffdf7,#fbf4e4);border:1px solid rgba(201,164,92,.5);border-radius:10px;box-shadow:0 30px 70px rgba(120,100,180,.22),inset 0 0 0 8px rgba(255,255,255,.6);overflow:hidden}
+.paper .dec{opacity:.9}.paper>*:not(.dec){position:relative;z-index:1}
+.bl{font:400 clamp(1.15rem,3.6vw,1.45rem)/2.05 var(--bn);color:var(--ink);margin-bottom:1.1rem;opacity:0}
+.bl.en{font:italic 500 clamp(1.25rem,3.8vw,1.6rem)/1.7 var(--serif)}
+.paper.in .bl{animation:lineIn 1.7s var(--ease) both;animation-delay:calc(.7s + var(--k)*1.5s)}
+.sig{font:clamp(2.2rem,7vw,3.2rem) var(--script);color:#6a54ab;text-align:right;margin-top:.6rem}
+/* ===== Medical ===== */
+.med{width:min(420px,88vw);overflow:visible}.med .fl1{animation:float 6s ease-in-out infinite}.med .fl2{animation:float 7s -2s ease-in-out infinite}.med .fl3{animation:float 5s -1s ease-in-out infinite}
+.sp{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px 3px rgba(236,220,174,.9);animation:tw 3s ease-in-out infinite}
+/* ===== Envelope ===== */
+.env{position:relative;width:min(340px,86vw);aspect-ratio:3/2;perspective:900px;border:0;background:none;padding:0;margin:30px 0 10px;filter:drop-shadow(0 25px 30px rgba(120,100,180,.28));animation:float 5s ease-in-out infinite}
+.eb,.ef,.fp{position:absolute;inset:0}.eb{background:linear-gradient(#f1e6cc,#e6d8b6);border-radius:6px;z-index:0}
+.lt{position:absolute;left:7%;right:7%;top:8%;bottom:10%;background:#fffdf7;border-radius:4px;z-index:1;transition:transform 1.1s .7s var(--ease);box-shadow:0 0 0 1px rgba(201,164,92,.3)}
+.lt::before{content:'';position:absolute;left:14%;right:14%;top:22%;height:2px;background:var(--gold2);box-shadow:0 12px 0 var(--gold2),0 24px 0 var(--gold2)}
+.ef{background:linear-gradient(#fff9ec,#f3e8cd);clip-path:polygon(0 100%,0 0,50% 58%,100% 0,100% 100%);z-index:2;border-radius:6px}
+.fp{height:58%;bottom:auto;background:linear-gradient(#f3e8cd,#e8d9b3);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;z-index:3;transition:transform .9s cubic-bezier(.5,0,.2,1),z-index 0s .45s}
+.seal{position:absolute;left:50%;top:47%;width:44px;height:44px;margin:-22px;border-radius:50%;display:grid;place-items:center;font-size:1.3rem;color:#fff;background:radial-gradient(circle at 30% 30%,#e8d5a3,var(--gold));z-index:4;transition:opacity .4s,transform .5s}
+.env.open .fp{transform:rotateX(180deg);z-index:0}.env.open .lt{transform:translateY(-52%)}.env.open .seal{opacity:0;transform:scale(.3)}
+.fl{display:none;position:relative;max-width:560px;width:100%;padding:clamp(2rem,6vw,3.2rem);text-align:center;transform-origin:top;overflow:hidden}
+.fl.show{display:block;animation:unfold 1.6s var(--ease) both}
+.fl p{font:italic 500 clamp(1.35rem,4vw,1.9rem)/1.5 var(--serif);margin-bottom:1rem;opacity:0}.fl.show p{animation:lineIn 1.3s var(--ease) both;animation-delay:calc(1s + var(--k)*.9s)}
+/* ===== Scenes (multi-page) & transitions ===== */
+.scene{position:fixed;inset:0;z-index:5;display:none;flex-direction:column;align-items:center;padding:84px 18px 120px;overflow-y:auto;overflow-x:hidden;text-align:center;-webkit-overflow-scrolling:touch}
+.scene.active{display:flex;animation:sin 1.3s var(--ease) both}
+#intro:not(.active){display:none}
+.wrap{margin:auto 0;width:100%;display:flex;flex-direction:column;align-items:center;gap:1.5rem}
+.scene.out{opacity:0;filter:blur(10px);transform:scale(.96);transition:opacity .7s,filter .7s,transform .8s var(--ease)}
+.e-glow{--f:scale(.92)}.e-floral{--f:translateX(48px)}.e-warm{--f:translateY(14px)}.e-zoom{--f:scale(1.25)}.e-fade{--f:scale(1.02)}
+#veil{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:0}
+.back{position:fixed;left:14px;top:14px;z-index:70;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.9);display:grid;place-items:center;color:var(--ink);background:rgba(255,255,255,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 24px rgba(120,100,180,.25);transition:opacity .6s,transform .3s var(--ease)}
+.back.hide{opacity:0;pointer-events:none;transform:translateX(-20px)}.back:hover{transform:scale(1.1)}.back:active{transform:scale(.9)}
+.dots i{width:10px;height:10px;border-radius:50%;border:1px solid var(--gold);transition:.6s}.dots i.on{background:var(--gold);box-shadow:0 0 10px var(--gold)}
+h2.bn{font:600 clamp(1.7rem,5.5vw,2.6rem)/1.3 var(--bn)}
+.gh{display:inline-block;animation:hglow 2.4s ease-in-out infinite}
+.cdw{display:flex;gap:clamp(.4rem,2.5vw,1rem);justify-content:center}
+.cdu{min-width:clamp(56px,17vw,92px);padding:.7rem .3rem;display:flex;flex-direction:column;align-items:center;gap:.2rem;background:rgba(255,255,255,.55);border:1px solid rgba(201,164,92,.35);border-radius:16px}
+.cdu b{display:block;overflow:hidden;font:600 clamp(1.7rem,7vw,2.7rem)/1.1 var(--serif);color:#6a54ab;font-variant-numeric:tabular-nums}
+.cdu b span{display:inline-block}.cdu b.tick span{animation:roll .6s var(--ease)}
+.cdu small{font:500 .58rem var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.cdone{font:italic 600 clamp(1.4rem,4.5vw,2.1rem)/1.4 var(--serif);color:#6a54ab;max-width:18em}
+@media(max-width:600px){.scene{padding:74px 14px 120px}.pill{padding:.9rem .8rem}}
+@keyframes sin{from{opacity:0;transform:var(--f,scale(1.06));filter:blur(10px)}}
+@keyframes roll{from{opacity:0;transform:translateY(-70%)}}
+@keyframes rise{0%{opacity:0;transform:translateY(0)}20%{opacity:.85}100%{opacity:0;transform:translateY(-60px) translateX(14px) rotate(14deg)}}
+@keyframes hglow{50%{transform:scale(1.22);filter:drop-shadow(0 0 10px #f3c6d9)}}
+/* ===== Keyframes ===== */
+@keyframes bg{50%{background-position:100% 100%}}@keyframes fadein{to{opacity:1}}
+@keyframes pulse{0%,100%{box-shadow:0 0 22px rgba(201,164,92,.35)}50%{box-shadow:0 0 48px rgba(201,164,92,.75)}}
+@keyframes bloom{0%{transform:scale(0);opacity:1}100%{transform:scale(4);opacity:0}}
+@keyframes float{50%{translate:0 -12px}}@keyframes sway{50%{transform:rotate(7deg)}}
+@keyframes beat{15%{transform:scale(1.18)}30%{transform:scale(1)}}@keyframes flick{to{transform:scale(1.12,.92) rotate(3deg)}}
+@keyframes tw{50%{opacity:.5;scale:.85}}@keyframes eq{to{height:20px}}@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes swap{from{opacity:0;transform:translateY(16px);filter:blur(5px)}}
+@keyframes pop{40%{transform:scale(1.5) rotate(40deg)}}
+@keyframes lineIn{from{opacity:0;transform:translateY(20px);filter:blur(5px);text-shadow:0 0 18px var(--gold)}60%{text-shadow:0 0 18px rgba(201,164,92,.6)}to{opacity:1;transform:none;filter:none;text-shadow:none}}
+@keyframes unfold{from{opacity:0;transform:perspective(900px) rotateX(-85deg);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@media(max-width:600px){.dots{display:none}.sec{padding:84px 16px 110px}.ptxt small{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}.rv,.w,.bl,.fl p,#open{opacity:1;transform:none;filter:none}}
+</style>
+<noscript><style>.rv,.w,.bl,#open{opacity:1!important;transform:none!important;filter:none!important}#intro,#fx,#veil,#bloom{display:none!important}body{overflow:auto!important}.scene{position:relative!important;display:flex!important;min-height:100vh}</style></noscript>
+</head><body>
+<!-- Shared SVG art: flowers and stethoscope -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="flower" viewBox="-20 -20 40 40"><g style="fill:var(--p,#d6c9f2)" opacity=".92"><ellipse rx="5.5" ry="10" cy="-9"/><ellipse rx="5.5" ry="10" cy="-9" transform="rotate(72)"/><ellipse rx="5.5" ry="10" cy="-9" transform="rotate(144)"/><ellipse rx="5.5" ry="10" cy="-9" transform="rotate(216)"/><ellipse rx="5.5" ry="10" cy="-9" transform="rotate(288)"/></g><circle r="4.2" style="fill:var(--c,#ecdcae)"/></symbol>
+<symbol id="steth" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M16 8v16a11 11 0 0 0 22 0V8"/><path d="M27 35v8a11 11 0 0 0 22 0v-7"/></g><circle cx="16" cy="7" r="3" fill="currentColor"/><circle cx="38" cy="7" r="3" fill="currentColor"/><circle cx="49" cy="31" r="6" fill="#ecdcae" stroke="#c9a45c" stroke-width="2.5"/></symbol>
+</defs></svg>
+<div class="orb o1" data-depth=".5"></div><div class="orb o2" data-depth=".9"></div><div class="orb o3" data-depth=".3"></div>
+<canvas id="fx" aria-hidden="true"></canvas><div id="prog" aria-hidden="true"></div><div id="bloom" aria-hidden="true"></div><div id="veil" aria-hidden="true"></div>
+
+<!-- ===== Cinematic opening ===== -->
+<section id="intro" class="scene active">
+ <svg class="idec" style="left:6%;top:12%;--p:#d6c9f2"><use href="#flower"/></svg>
+ <svg class="idec" style="right:7%;top:18%;--p:#cfe2f4;animation-delay:-2s"><use href="#flower"/></svg>
+ <svg class="idec" style="left:12%;bottom:12%;--p:#ecdcae;animation-delay:-4s"><use href="#flower"/></svg>
+ <svg class="idec" style="right:10%;bottom:14%;--p:#e8d9fb;animation-delay:-1s"><use href="#flower"/></svg>
+ <p class="il" data-split style="--d:.5s">A little something for you...</p>
+ <p class="il il2" data-split style="--d:2.3s">Someone made a little corner of the internet just for you, Dr. Anuska.</p>
+ <button id="open" class="btn">Begin Your Surprise ✨</button>
+</section>
+
+<div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+<main id="main">
+<!-- PAGE 2 · Birthday celebration -->
+<section class="scene" id="home" aria-label="Birthday celebration">
+ <svg class="dec" data-depth=".6" style="left:4%;top:10%;--p:#d6c9f2"><use href="#flower"/></svg><svg class="dec" data-depth="1" style="right:5%;top:16%;--p:#cfe2f4"><use href="#flower"/></svg><svg class="dec" data-depth=".8" style="left:9%;bottom:14%;--p:#ecdcae"><use href="#flower"/></svg>
+ <div class="wrap">
+  <h1><span class="hb" data-split style="--d:.2s">Happy Birthday,</span>
+   <span class="nm"><span data-split style="--d:.7s">Dr. Anuska</span><svg class="steth rv" style="--d:1.3s" aria-hidden="true"><use href="#steth"/></svg><span class="hrt rv" style="--d:1.5s">♡</span></span></h1>
+  <p class="lead" data-split style="--d:1.1s">May your world always be as beautiful as the dreams you're working towards.</p>
+  <div class="glass pill rv" style="--d:1.6s"><b>15 DECEMBER</b>
+   <div class="cdw" id="cdw" role="timer" aria-label="Countdown to the birthday">
+    <div class="cdu"><b id="cd-d"><span>00</span></b><small>Days</small></div><div class="cdu"><b id="cd-h"><span>00</span></b><small>Hours</small></div><div class="cdu"><b id="cd-m"><span>00</span></b><small>Minutes</small></div><div class="cdu"><b id="cd-s"><span>00</span></b><small>Seconds</small></div></div>
+   <p id="cdone" class="cdone" hidden aria-live="polite"></p></div>
+  <div class="cake rv" id="herocake" style="--d:2s"></div>
+  <p id="wishmsg" class="swapbox" style="min-height:1.6em" aria-live="polite"></p>
+  <button class="btn rv" data-next style="--d:2.3s">There's More For You ✨</button>
+ </div>
+</section>
+
+<!-- PAGE 3 · Birthday wish from Arnab -->
+<section class="scene" id="letter" aria-label="A wish from Arnab">
+ <div class="wrap">
+  <h2 data-split>A Little Wish From Arnab</h2>
+  <article class="paper" id="paper">
+   <svg class="dec" style="left:-18px;top:-18px;--p:#d6c9f2"><use href="#flower"/></svg><svg class="dec" style="right:-22px;bottom:-22px;--p:#cfe2f4"><use href="#flower"/></svg>
+   <p class="bl en" lang="en" style="--k:0">Happy Birthday! <span class="gh">❤️</span></p>
+   <p class="bl en" lang="en" style="--k:.7">Wishing you endless happiness, good health and success in everything life has in store for you.</p>
+   <p class="bl en" lang="en" style="--k:1.5">May all your dreams turn into reality.</p>
+   <p class="bl en" lang="en" style="--k:2.2">I'm sure that one day you'll grow into an exceptional doctor, making a difference in countless lives with your knowledge, compassion and dedication.</p>
+   <p class="bl en" lang="en" style="--k:3.4">May the journey ahead be as wonderful as the future you're working towards.</p>
+   <p class="bl en" lang="en" style="--k:4.3">Keep smiling and shining! ✨</p>
+   <p class="bl sig" style="--k:5">— Arnab</p>
+  </article>
+  <button class="btn rv" data-next style="--d:4s">There's More Ahead ✨</button>
+ </div>
+</section>
+
+<!-- PAGE 5 · One Day, Dr. Anuska -->
+<section class="scene" id="doctor" aria-label="One day, Dr. Anuska">
+ <span class="sp" style="left:22%;top:22%"></span><span class="sp" style="left:76%;top:26%;animation-delay:-1s"></span><span class="sp" style="left:16%;top:64%;animation-delay:-2s"></span><span class="sp" style="left:84%;top:70%;animation-delay:-.5s"></span>
+ <div class="wrap">
+ <svg class="med rv" viewBox="0 0 320 240" role="img" aria-label="Illustration of a graduation cap, a medical book and a stethoscope">
+  <defs><radialGradient id="rg"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#d6c9f2" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="160" cy="120" r="115" fill="url(#rg)"/>
+  <g class="fl2"><path d="M60 175l100 20 100-20v28l-100 20-100-20z" fill="#fff7e6" stroke="#c9a45c" stroke-width="2"/><path d="M160 195v28" stroke="#c9a45c" stroke-width="2"/><path d="M75 182l85 17M245 182l-85 17" stroke="#ecdcae" stroke-width="2"/></g>
+  <g class="fl1"><path d="M160 48l78 31-78 31-78-31z" fill="#5b4a9a"/><path d="M116 98v24q44 24 88 0V98l-44 16z" fill="#7a68b8"/><path d="M238 79v40" stroke="#c9a45c" stroke-width="3"/><circle cx="238" cy="124" r="5" fill="#c9a45c"/></g>
+  <g class="fl3" fill="#c9a45c"><path d="M52 52h14v14h14v14H66v14H52V80H38V66h14z" opacity=".9"/></g>
+  <g class="fl3"><svg x="228" y="128" width="70" height="70" color="#6a54ab"><use href="#steth" class="steth"/></svg></g>
+ </svg>
+ <h2 data-split style="--d:.3s">One Day, Dr. Anuska.<svg class="steth" aria-hidden="true"><use href="#steth"/></svg></h2>
+ <p class="lead" data-split style="--d:.7s">Every great journey begins with a single step. Keep learning, keep growing, and keep moving towards the incredible doctor you're working to become.</p>
+ <button class="btn rv" data-next style="--d:1.8s">Open Your Final Surprise</button>
+ </div>
+</section>
+
+<!-- FINAL PAGE · Letter -->
+<section class="scene" id="final" aria-label="The final letter">
+ <div class="wrap">
+  <h2 data-split>One Last Little Surprise...</h2>
+  <button id="env" class="env rv" style="--d:.6s" aria-label="Open the envelope"><span class="eb"></span><span class="lt"></span><span class="ef"></span><span class="fp"></span><span class="seal">♡</span></button>
+  <p class="hint rv" id="envhint" style="--d:.9s">Tap the envelope.</p>
+  <article class="glass fl" id="fl">
+   <svg class="dec" style="left:-16px;top:-16px;--p:#d6c9f2"><use href="#flower"/></svg><svg class="dec" style="right:-18px;bottom:-18px;--p:#cfe2f4"><use href="#flower"/></svg>
+   <p style="--k:0">Hope this little surprise brings a smile to your face.</p>
+   <p style="--k:1">Keep shining, Dr. Anuska.</p>
+   <p style="--k:2">Happy Birthday once again!</p>
+   <p style="--k:3">With warm wishes,<br><span style="font:2.4rem var(--script);color:#6a54ab">Arnab</span></p>
+  </article>
+  <button id="replay" class="btn rv" style="--d:1.2s">Replay the magic ✨</button>
+ </div>
+</section>
+</main>
+
+<button id="back" class="back hide" aria-label="Go back one page"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+
+<script>
+'use strict';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const rnd=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.random()*a.length|0],sleep=ms=>new Promise(r=>setTimeout(r,rm?0:ms));
+
+/* ===== Word-by-word text splitting (plain text + optional trailing svg) ===== */
+$$('[data-split]').forEach(el=>{const svg=el.querySelector('svg'),t=el.textContent.trim().split(/\s+/);el.setAttribute('aria-label',t.join(' '));el.innerHTML=t.map((w,i)=>`<span class="w" aria-hidden="true" style="--i:${i}">${w}</span>`).join(' ');if(svg)el.append(' ',svg)});
+
+/* ===== Scroll reveals ===== */
+
+/* ===== Particle canvas: petals, gold dust, butterflies, confetti bursts ===== */
+const cv=$('#fx'),cx=cv.getContext('2d');let W,H,P=[];
+const PET=['#d6c9f2','#ece4fb','#bcd7f2','#ffffff','#ecdcae'],CONF=['#d6c9f2','#bcd7f2','#ecdcae','#fff','#c9a45c','#e8d9fb'];
+function size(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0)}
+function mk(t,x,y){const p={t,x:x??rnd(0,W),y:y??rnd(0,H),s:rnd(.6,1.6),r:rnd(0,6.28),vr:rnd(-.02,.02),c:pick(PET),ph:rnd(0,6.28),life:1,g:0,vx:0,vy:0};
+ if(t==='petal'){p.vx=rnd(-.3,.5);p.vy=rnd(.4,1);p.s=rnd(5,10)}
+ else if(t==='dust'){p.vx=rnd(-.15,.15);p.vy=-rnd(.1,.4);p.c='#e3c47e';p.s=rnd(1,2.6)}
+ else if(t==='bfly'){p.a=rnd(0,6.28);p.sp=rnd(.5,.9);p.s=rnd(.8,1.3);p.c=pick(['#b79ee6','#9cc4ec','#d9bb7a'])}
+ else if(t==='burst'){const a=rnd(0,6.28),v=rnd(2,9);p.vx=Math.cos(a)*v;p.vy=Math.sin(a)*v-3;p.g=.17;p.s=rnd(2,5);p.c=pick(CONF);p.sh=Math.random()<.5}
+ return p}
+function burst(x,y,n=60){if(rm)n=Math.min(n,12);for(let i=0;i<n;i++)P.push(mk('burst',x,y))}
+function populate(petals,dust,bf){const k=W<600?.6:1;for(let i=0;i<petals*k;i++)P.push(mk('petal'));for(let i=0;i<dust*k;i++)P.push(mk('dust'));for(let i=0;i<bf;i++)P.push(mk('bfly'))}
+function tick(t){cx.clearRect(0,0,W,H);
+ for(let i=P.length-1;i>=0;i--){const p=P[i];
+  if(p.t==='bfly'){p.a+=Math.sin(t/900+p.ph)*.04;p.x+=Math.cos(p.a)*p.sp;p.y+=Math.sin(p.a)*p.sp;if(p.x<-30)p.x=W+20;if(p.x>W+30)p.x=-20;if(p.y<-30)p.y=H+20;if(p.y>H+30)p.y=-20;
+   const f=rm?.8:Math.abs(Math.sin(t/110+p.ph));cx.globalAlpha=.85;cx.fillStyle=p.c;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a+1.57);cx.scale(p.s,p.s);
+   for(const s of[-1,1]){cx.save();cx.scale(s*(.2+.8*f),1);cx.beginPath();cx.ellipse(7,-4,8,6,-.5,0,6.3);cx.ellipse(6,5,5,4,.5,0,6.3);cx.fill();cx.restore()}cx.restore();continue}
+  p.x+=p.vx+(p.t==='petal'?Math.sin(t/700+p.ph)*.6:0);p.y+=p.vy;p.vy+=p.g;p.r+=p.vr;
+  if(p.tmp&&(p.x>W+80||p.y<-60||p.y>H+60)){P.splice(i,1);continue}
+  if(p.t==='burst'){p.life-=.012;p.vx*=.985;if(p.life<=0){P.splice(i,1);continue}}
+  else if(p.y>H+30||p.y<-40){p.y=p.vy<0?H+20:-20;p.x=rnd(0,W)}
+  cx.globalAlpha=p.t==='burst'?p.life:p.t==='dust'?.4+.5*Math.abs(Math.sin(t/800+p.ph)):.8;cx.fillStyle=p.c;
+  if(p.t==='dust'||(p.t==='burst'&&p.sh)){cx.beginPath();cx.arc(p.x,p.y,p.s,0,6.3);cx.fill();continue}
+  cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);
+  if(p.t==='petal'){cx.beginPath();cx.ellipse(0,0,p.s,p.s*.55,0,0,6.3);cx.fill()}else cx.fillRect(-p.s,-p.s/2,p.s*2,p.s);
+  cx.restore()}
+ cx.globalAlpha=1;requestAnimationFrame(tick)}
+size();addEventListener('resize',size);populate(rm?0:12,30,rm?0:2);requestAnimationFrame(tick);
+
+/* ===== Simple scene navigation ===== */
+const SC=[null,$('#intro'),...$$('#main .scene')],T={2:'open',3:'floral',4:'zoom',5:'fade'};
+const VEIL={
+ floral:{bg:'linear-gradient(100deg,transparent 15%,rgba(214,201,242,.85) 42%,#fdf8ee 52%,rgba(214,201,242,.85) 62%,transparent 85%)',kf:[{opacity:1,transform:'translateX(-100%)'},{opacity:1,transform:'translateX(100%)'}]},
+ warm:{bg:'radial-gradient(circle at 50% 60%,#fff6e2,#f3e8d0 70%)',kf:[{opacity:0},{opacity:.95,offset:.5},{opacity:0}]},
+ zoom:{bg:'radial-gradient(circle,#fff 0,#ecdcae 22%,#d6c9f2 50%,transparent 70%)',kf:[{opacity:0,transform:'scale(.2)'},{opacity:1,transform:'scale(1.3)',offset:.5},{opacity:0,transform:'scale(2.4)'}]},
+ fade:{bg:'linear-gradient(#fdf8ee,#efe9fb)',kf:[{opacity:0},{opacity:1,offset:.5},{opacity:0}]}};
+let cur=1,busy=false;
+function sweep(k){if(rm)return;const n=W<600?14:26;
+ if(k==='floral'||k==='warm')for(let i=0;i<Math.min(n,10);i++){const p=mk('petal',rnd(0,W),H+10);p.tmp=1;p.vy=-rnd(1,2.5);p.vx=rnd(-.4,.4);P.push(p)}}
+function reveal(sc,on){sc.querySelectorAll('.rv,[data-split],.paper').forEach(e=>e.classList.toggle('in',on))}
+function ui(){$$('.dots i').forEach((d,i)=>d.classList.toggle('on',i<cur));$('#prog').style.transform=`scaleX(${(cur-1)/4})`;$('#back').classList.toggle('hide',cur<3)}
+async function go(n,k){if(busy||n===cur||n<2||n>5)return;busy=true;
+ try{k=k||(n<cur?'fade':T[n]);const from=SC[cur],to=SC[n],v=$('#veil');
+  if(k==='open'){$('#bloom').classList.add('go');burst(W/2,H/2,150)}
+  else{const V=VEIL[k];v.style.background=V.bg;if(v.animate&&!rm)v.animate(V.kf,{duration:1500,easing:'ease-in-out'});sweep(k)}
+  from.classList.add(cur===1?'leave':'out');await sleep(k==='open'?800:450);
+  from.classList.remove('active','out','leave');reveal(from,false);if(cur===5)resetEnv();
+  to.className='scene active e-'+(k==='open'?'glow':k);to.scrollTop=0;cur=n;ui();
+  await sleep(80);reveal(to,true);await sleep(k==='open'?650:450)}
+ finally{busy=false}}
+$$('[data-next]').forEach(b=>b.onclick=()=>go(cur+1));$('#back').onclick=()=>go(cur-1,'fade');
+$('#open').onclick=()=>{document.body.classList.add('in');go(2,'open')};
+reveal(SC[1],true);ui();
+
+/* ===== Cakes + candles ===== */
+const CAKE='<svg viewBox="0 -40 200 150" aria-hidden="true"><ellipse cx="100" cy="102" rx="96" ry="8" fill="#ecdcae" opacity=".8"/><rect x="15" y="60" width="170" height="42" rx="10" fill="#c9b6ee"/><path d="M15 70q10 14 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0H185V60H15z" fill="#fffaf0"/><rect x="45" y="30" width="110" height="34" rx="9" fill="#e4d9fb"/><path d="M45 40q9 12 18 0t18 0 18 0 18 0 18 0 18 0H155V32H45z" fill="#fff"/><circle cx="68" cy="28" r="4.5" fill="#c9a45c"/><circle cx="132" cy="28" r="4.5" fill="#9cc4ec"/><circle cx="60" cy="86" r="3" fill="#ecdcae"/><circle cx="100" cy="90" r="3" fill="#bcd7f2"/><circle cx="140" cy="86" r="3" fill="#ecdcae"/></svg>';
+function cake(el,live){el.innerHTML=CAKE+[36,50,64].map((l,i)=>live?`<button class="candle" style="left:${l}%" aria-label="Blow out candle ${i+1}"></button>`:`<span class="candle" style="left:${l}%"></span>`).join('')}
+cake($('#herocake'),true);
+function swap(el,txt){el.textContent=txt;el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}
+const cs=$$('#herocake .candle');let out=0;
+cs.forEach(c=>c.onclick=()=>{if(c.classList.contains('out'))return;c.classList.add('out');out++;const r=c.getBoundingClientRect();burst(r.left+5,r.top-10,14);
+ if(out===cs.length){swap($('#wishmsg'),'Make a wish ✨');burst(W/2,H*.5,110);setTimeout(()=>{cs.forEach(x=>x.classList.remove('out'));out=0;$('#wishmsg').textContent=''},4500)}});
+
+/* ===== Envelope ===== */
+$('#env').onclick=async e=>{const b=e.currentTarget;if(b.classList.contains('open'))return;b.classList.add('open');b.setAttribute('aria-label','Envelope opened');$('#envhint').hidden=true;
+ await sleep(1500);if(cur!==5)return;$('#fl').classList.add('show');const r=b.getBoundingClientRect();burst(r.left+r.width/2,r.top,35);await sleep(700);$('#fl').scrollIntoView({behavior:rm?'auto':'smooth',block:'center'})};
+function resetEnv(){const b=$('#env');b.classList.remove('open');b.setAttribute('aria-label','Open the envelope');$('#fl').classList.remove('show');$('#envhint').hidden=false}
+$('#replay').onclick=()=>go(2,'fade');
+
+/* ===== Live countdown to 15 Dec 2026, 12:00 AM IST (absolute instant, device timezone irrelevant) ===== */
+const TARGET=new Date('2026-12-15T00:00:00+05:30').getTime();let done=false;
+function cdTick(){const d=Math.max(0,TARGET-Date.now());
+ if(d===0){if(!done){done=true;$('#cdw').hidden=true;const m=$('#cdone');m.hidden=false;m.textContent='Today is your special day! Happy Birthday, Dr. Anuska! ♡';if(cur===2)burst(W/2,H/2,150)}return}
+ const v={d:Math.floor(d/864e5),h:Math.floor(d/36e5)%24,m:Math.floor(d/6e4)%60,s:Math.floor(d/1e3)%60};
+ for(const k in v){const b=$('#cd-'+k),s=k==='d'?String(v[k]):String(v[k]).padStart(2,'0');if(b.dataset.v!==s){b.dataset.v=s;b.firstChild.textContent=s;b.classList.remove('tick');void b.offsetWidth;b.classList.add('tick')}}}
+cdTick();setInterval(cdTick,1000);
+
+</script>
+</body></html>
